@@ -123,7 +123,7 @@ st.markdown('<p class="sub-header">Pregunta en lenguaje natural y obtén anális
 # Función para configurar Gemini
 def setup_gemini(api_key):
     genai.configure(api_key=api_key)
-    model = genai.GenerativeModel('gemini-pro')
+    model = genai.GenerativeModel('gemini-1.5-flash')
     return model
 
 # Función para obtener el esquema de la tabla
